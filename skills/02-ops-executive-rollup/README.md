@@ -2,7 +2,7 @@
 
 **Turns a messy pile of weekly updates into a COO-ready brief you can read in 60 seconds, with every gap flagged instead of papered over.**
 
-[⬇ Download `02-ops-executive-rollup.zip`](../02-ops-executive-rollup.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [Back to the pack](../../README.md)
+[⬇ Download `02-ops-executive-rollup.zip`](../02-ops-executive-rollup.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [6 test examples](../../examples/02-ops-executive-rollup/) · [Back to the pack](../../README.md)
 
 ---
 

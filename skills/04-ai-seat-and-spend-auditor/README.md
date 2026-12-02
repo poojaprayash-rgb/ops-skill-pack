@@ -2,7 +2,7 @@
 
 **Find the AI subscriptions you're paying for twice, the seats nobody uses, and a 30-day plan to consolidate without upsetting your power users.**
 
-[⬇ Download `04-ai-seat-and-spend-auditor.zip`](../04-ai-seat-and-spend-auditor.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [Back to the pack](../../README.md)
+[⬇ Download `04-ai-seat-and-spend-auditor.zip`](../04-ai-seat-and-spend-auditor.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [5 test examples](../../examples/04-ai-seat-and-spend-auditor/) · [Back to the pack](../../README.md)
 
 ---
 

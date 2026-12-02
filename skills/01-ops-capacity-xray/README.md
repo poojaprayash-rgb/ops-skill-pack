@@ -2,7 +2,7 @@
 
 **An operational audit that shows where your team's hours are going, what that costs, and what a structured AI workflow would change. Built on your own documents.**
 
-[⬇ Download `01-ops-capacity-xray.zip`](../01-ops-capacity-xray.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [Back to the pack](../../README.md)
+[⬇ Download `01-ops-capacity-xray.zip`](../01-ops-capacity-xray.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [9 test examples](../../examples/01-ops-capacity-xray/) · [Back to the pack](../../README.md)
 
 ---
 

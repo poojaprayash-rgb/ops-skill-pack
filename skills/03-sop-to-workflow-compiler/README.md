@@ -2,7 +2,7 @@
 
 **Turns a long manual SOP into a reusable AI workflow your junior staff can run the same way every time, without pasting the SOP into every chat.**
 
-[⬇ Download `03-sop-to-workflow-compiler.zip`](../03-sop-to-workflow-compiler.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [Back to the pack](../../README.md)
+[⬇ Download `03-sop-to-workflow-compiler.zip`](../03-sop-to-workflow-compiler.zip) · [View the skill instructions (`SKILL.md`)](SKILL.md) · [7 test examples](../../examples/03-sop-to-workflow-compiler/) · [Back to the pack](../../README.md)
 
 ---
 

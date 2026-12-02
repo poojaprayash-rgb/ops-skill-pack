@@ -13,6 +13,7 @@ This open-source Skill Pack replaces blank-chat prompting with **Context Compres
 
 - [What's inside the pack](#whats-inside-the-pack)
 - [Which skill should I use?](#which-skill-should-i-use)
+- [Test examples](#test-examples)
 - [What is a Skill?](#what-is-a-skill)
 - [Installation](#installation)
 - [How the skills work together](#how-the-skills-work-together)
@@ -49,6 +50,12 @@ Each skill has its own detailed guide covering what it does, what to paste, a wo
 | "Why are we paying for three AI tools that do the same thing?" | **04 Seat & Spend Auditor** |
 
 Each skill's description says what it's *not* for, so Claude picks the right one even when several are installed.
+
+---
+
+## Test examples
+
+The [`examples/`](examples/README.md) folder has a ready-to-paste test for **every use case**: 9 for the Capacity X-Ray, 6 for the Executive Rollup, 7 for the SOP Compiler, and 5 for the Seat & Spend Auditor. Each file has the prompt, the sample input, and what a good result should contain. All of the data is invented, so it's safe to paste anywhere.
 
 ---
 
