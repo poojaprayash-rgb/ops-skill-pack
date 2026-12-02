@@ -1,6 +1,6 @@
 ---
 name: sop-to-workflow-compiler
-description: Convert bloated manual SOPs, checklists, or process documents into a compressed, 1-click AI workflow template with static context separation and a 3-Line Evaluation Gate. Use when the user pastes an SOP, playbook, or step-by-step process and wants to automate or standardize it for their team.
+description: Convert bloated manual SOPs, checklists, or process documents into a compressed, 1-click AI workflow template with static context separation and a 3-Line Evaluation Gate. Use when the user pastes an SOP, playbook, or step-by-step process and wants to automate or standardize it for their team. Not for capacity or payroll audits of an SOP.
 ---
 
 # SOP-to-Workflow Compiler

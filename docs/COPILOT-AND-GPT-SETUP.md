@@ -26,4 +26,4 @@ While `.zip` Skill uploads are native to Claude, every Skill in `/skills/` is wr
 ---
 
 ## Pro Tip for Team Rollouts
-Do not email raw prompts to your staff—employees forget to copy-paste them after week one. Always save these instructions inside a **shared workspace** (Claude Project, ChatGPT Project, or Copilot Agent) so every manager runs the exact same standardized schema.
+Do not email raw prompts to your staff. Employees forget to copy-paste them after week one. Always save these instructions inside a **shared workspace** (Claude Project, ChatGPT Project, or Copilot Agent) so every manager runs the exact same standardized schema.
