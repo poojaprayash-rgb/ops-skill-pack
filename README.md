@@ -49,7 +49,7 @@ Every Skill in this pack applies the four pillars of **[The GrowthScript Method]
 
 ## About GrowthScript
 
-Built by **Pooja Kalita** (12+ yrs Product Leader at Microsoft, Splunk, and Axway; Certified AI Trainer) and **Pallav Laskar** (20 yrs Software Engineering, 12 yrs at Adobe) at **[GrowthScript](https://growthscript.pro)**.
+Built by **Pooja Kalita** (12+ yrs Product Leader at Microsoft, Splunk, and Axway; Certified AI Trainer) at **[GrowthScript](https://growthscript.pro)**.
 
 In a recent 4-week operational enablement sprint for a 600-person organization, applying these exact principles **cut AI token spend by 60%**, **consolidated 30% of redundant AI tools**, and **lifted active weekly adoption by 40%**—without building fragile custom agents.
 
@@ -57,5 +57,5 @@ In a recent 4-week operational enablement sprint for a 600-person organization, 
 
 If this Skill Pack exposes bottlenecks in your operations and you want hands-on help rolling out standardized workflows across your departments:
 
-* **The 14-Day Ops Workflow & AI Seat Cleanup ($4,500 Flat Fee):** Full license waste audit + 3 custom-engineered departmental workflows + manager rollout training.
+* **The 14-Day Ops Workflow & AI Seat Cleanup:** Full license waste audit + 3 custom-engineered departmental workflows + manager rollout training.
 * **Live 60-Minute Ops AI Working Lab:** Bring one messy workflow and build a clean template live with our team. → [Learn more at growthscript.pro](https://growthscript.pro)
