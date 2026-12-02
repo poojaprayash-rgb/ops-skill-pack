@@ -25,7 +25,7 @@ This open-source Skill Pack replaces blank-chat prompting with **Context Compres
 ### Option A: Claude (Claude.ai, Claude Team/Enterprise, or Claude Code)
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/growthscript/ops-skill-pack.git
+   git clone https://github.com/poojaprayash-rgb/ops-skill-pack.git
    ```
 2. Grab the ready-made `.zip` for any skill inside `/skills/` (e.g., `skills/01-ops-capacity-xray.zip`).
 3. Go to **Claude → Settings → Capabilities → Skills** and upload the `.zip` file.
